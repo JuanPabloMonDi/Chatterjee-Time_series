@@ -31,8 +31,8 @@ This repository contains the following components:
     - The daily minimum temperatures in Melbourne, Australia, 1981-1990, originally provided by the Australian Bureau of Meteorology and publicly available through the Machine Learning Datasets repository of [jbrownlee](https://github.com/jbrownlee/Datasets) user.
 
 > [!NOTE]
+> - In case you want to cite this GitHub repository, please use the same citation as the paper:
 >
-> - In case you wanna cite this GitHub, please use the same citation of the paper.
-<blockquote><sub> Montaño Díaz, J. P., & Arrieta-Prieto, M. E. (2026). Measuring general associations in time series: an adaptation and empirical evaluation of the CODEC coefficient in determining autoregressive dynamics. Communications in Statistics - Simulation and Computation, 1–31. https://doi.org/10.1080/03610918.2026.2762352</sub></blockquote>
+>   <sub>Montaño Díaz, J. P., & Arrieta-Prieto, M. E. (2026). Measuring general associations in time series: an adaptation and empirical evaluation of the CODEC coefficient in determining autoregressive dynamics. *Communications in Statistics - Simulation and Computation*, 1–31. https://doi.org/10.1080/03610918.2026.2762352</sub>
 >
 > - Feel free to contact the authors to give your feedback about the code and implementation.
