@@ -34,4 +34,5 @@ This repository contains the following components:
 >
 > - In case you wanna cite this GitHub, please use the same citation of the paper.
 <blockquote><sub> Montaño Díaz, J. P., & Arrieta-Prieto, M. E. (2026). Measuring general associations in time series: an adaptation and empirical evaluation of the CODEC coefficient in determining autoregressive dynamics. Communications in Statistics - Simulation and Computation, 1–31. https://doi.org/10.1080/03610918.2026.2762352</sub></blockquote>
+>
 > - Feel free to contact the authors to give your feedback about the code and implementation.
